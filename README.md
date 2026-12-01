@@ -9,6 +9,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-Maheshkumarv1555-39FF14?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d1117)](mailto:Maheshkumarv1555@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-mahesh.ez-39FF14?style=for-the-badge&logo=discord&logoColor=black&labelColor=0d1117)](https://discord.com/users/mahesh.ez)
 [![GitHub](https://img.shields.io/badge/GitHub-itz--Maheshkumar-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=0d1117)](https://github.com/itz-Maheshkumar)
+[![LeetCode](https://img.shields.io/badge/LeetCode-xzk4h3FEbe-39FF14?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0d1117)](https://leetcode.com/u/xzk4h3FEbe/)
 
 <img src="https://komarev.com/ghpvc/?username=itz-Maheshkumar&label=PROFILE+VIEWS&color=39FF14&style=flat-square" alt="profile views" />
 
@@ -48,7 +49,14 @@ itz-maheshkumar@github ~ % cat fun_fact.txt
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,py,css,html&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,js&theme=dark" />
+
+**Libraries**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0d1117)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=0d1117)
+![LangChain](https://img.shields.io/badge/LangChain-39FF14?style=for-the-badge&logo=langchain&logoColor=black&labelColor=0d1117)
+![HF Transformers](https://img.shields.io/badge/HF%20Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=0d1117)
 
 **AI / LLM / Agents**
 
@@ -61,6 +69,9 @@ itz-maheshkumar@github ~ % cat fun_fact.txt
 **Backend, Data & DevOps**
 
 <img src="https://skillicons.dev/icons?i=fastapi,django,nextjs,postgres,mongodb,mysql,sqlite,docker,git,github,githubactions&theme=dark" />
+
+![REST API](https://img.shields.io/badge/REST%20API-39FF14?style=for-the-badge&logo=swagger&logoColor=black&labelColor=0d1117)
+![Kubeflow](https://img.shields.io/badge/Kubeflow-39FF14?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMTMuMDkgMjEwLjg4OSI%2BPHBhdGggZD0iTTU5LjI4Niw3MS42MjlsNC43MjUsMTE3LjY3Myw4NC45OTktMTA4LjQ3NmMyLjY2My0zLjQwNCw3LjU4MS00LjAwNSwxMC45ODUtMS4zNDIuMDI2LjAyMS4wNTMuMDQxLjA3OS4wNjJsNTMuMDE2LDQyLjU1MS0xNy4yODgtNzUuNjE3LTEzNi41MTcsMjUuMTQ4WiIgZmlsbD0iIzQyNzlmNCIvPjxwYXRoIGQ9Ik02Ni45NSwyMTAuODg5aDc1LjM5OGwtNDYuMjk3LTM3LjE0Ni0yOS4xMDEsMzcuMTQ2WiIgZmlsbD0iIzAwMjhhYSIvPjxwYXRoIGQ9Ik0xNTYuNDIxLDk2LjcybC01MC43MTEsNjQuNzAzLDU0LjAzLDQzLjM0Niw1MS4yNTMtNjQuMjY1LTU0LjU3Mi00My43ODRaIiBmaWxsPSIjMDE0YmQxIi8%2BPHBhdGggZD0iTTQ1LjA2NCw2MC4yNzdsLjAxMi0uMDEyTDg5LjY2Niw0LjM0NSwxNy43NiwzOC45NzgsMCwxMTYuNzg1czQ1LjA2NC01Ni41MDgsNDUuMDY0LTU2LjUwOFoiIGZpbGw9IiNiZWRjZmYiLz48cGF0aCBkPSJNLjk5MSwxNDAuNjY2bDQ3Ljc2MSw1OS44ODUtNC41NTItMTE0LjA3N1MuOTkxLDE0MC42NjYuOTkxLDE0MC42NjZaIiBmaWxsPSIjNmNhMWZmIi8%2BPHBhdGggZD0iTTE4MS45MjYsMzMuMTEyTDExMy4xNjYsMGwtNDIuNzkzLDUzLjY2MnMxMTEuNTUzLTIwLjU1LDExMS41NTMtMjAuNTVaIiBmaWxsPSIjYTFjM2ZmIi8%2BPC9zdmc%2B&labelColor=0d1117)
 
 **AI-Assisted Dev Tools**
 
@@ -150,15 +161,18 @@ An AI-powered agent that automates and orchestrates sequences of tasks — built
 
 ## `$ cat certifications.log`
 
-- 🎓 Introduction to ML — NPTEL (2026)
-- 🎓 Database and SQL Querying — Udemy (2025)
-- 🎓 Problem Solving using C — NPTEL (2024)
-- 🎓 Agentic AI — Hugging Face (2026)
-- 🎓 GitHub Foundations — DataCamp (2026)
+- 🎓 GitHub Foundations — Microsoft Learn (2026)
+- 🎓 AI Engineer for Developers Associate — DataCamp (2026)
+- 🎓 Python Developer Associate — DataCamp (2026)
 - 🎓 Claude Code in Action — Anthropic Academy (2026)
 - 🎓 Building with Claude API — Anthropic Academy (2026)
 - 🎓 Introduction to MCP — Anthropic Academy (2026)
 - 🎓 MCP Advanced Topics — Anthropic Academy (2026)
+- 🎓 Agentic AI — Hugging Face (2026)
+- 🎓 Introduction to ML — NPTEL (2026)
+- 🎓 Getting Started with Competitive Programming — NPTEL (2026)
+- 🎓 Problem Solving using C — NPTEL (2024)
+- 🎓 Database and SQL Querying — Udemy (2025)
 
 <br/>
 
