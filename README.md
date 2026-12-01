@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Maheshkumar+V;MSc+Computer+Science+Student;Building+LLM+%26+Agentic+AI+Applications;Turning+curiosity+into+code." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Maheshkumar+Venkatachalam;MSc+Computer+Science+Student;Building+LLM+%26+Agentic+AI+Applications;Turning+curiosity+into+code." alt="Typing SVG" />
 
 <br/>
 
@@ -22,7 +22,7 @@ itz-maheshkumar@github ~ % whoami
 ```
 
 ```yaml
-name:        Maheshkumar V
+name:        Maheshkumar Venkatachalam
 role:        MSc Computer Science Student
 based_in:    Tamil Nadu, India
 portfolio:   https://itz-maheshkumar.github.io/
